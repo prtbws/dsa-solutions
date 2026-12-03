@@ -26,7 +26,7 @@ public:
 
         vector<pair<int, int>>dirs = {{1,0}, {-1, 0}, {0,1}, {0, -1}};
 
-        int mins = -1;
+        int mins = 0;
 
         while(!q.empty()) {
 
@@ -52,7 +52,7 @@ public:
             mins++;
         }
 
-        if (fresh==0) return mins;
+        if (fresh==0) return mins-1;  
         return -1;
     }
 };
