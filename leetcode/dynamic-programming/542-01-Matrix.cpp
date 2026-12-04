@@ -1,31 +1,29 @@
 class Solution {
 public:
     vector<vector<int>> updateMatrix(vector<vector<int>>& mat) {
+        
         int m = mat.size();
         int n = mat[0].size();
 
         queue<pair<int, int>>q;
-        vector<vector<int>> ans(m, vector<int>(n, -1));
+        vector<vector<int>>ans(m, vector<int>(n, -1));
 
-        for (int i  = 0; i<m; i++) {
-            for (int j = 0; j<n; j++) {
+        for (int i = 0; i<m; i++) {
+            for (int j= 0; j<n; j++) {
                 if (mat[i][j]==0) {
-
-                    q.push({i,j});
                     ans[i][j] = 0;
+                    q.push({i,j});
                 }
             }
         }
-
-        vector<pair<int, int>> dirs = {{-1,0},{1, 0}, {0,1}, {0,-1}};
+        vector<pair<int, int>> dirs = {{-1, 0}, {1, 0}, {0,-1}, {0,1}};
 
         while(!q.empty()) {
 
             auto [x,y] = q.front();
             q.pop();
 
-            for (auto [dx,dy] : dirs) {
-
+            for (auto [dx, dy] : dirs) {
                 int i = x+dx;
                 int j = y+dy;
 
