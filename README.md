@@ -7,7 +7,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 120**
+**Total solved: 121**
 
 ## Codeforces
 
@@ -53,10 +53,11 @@ Solutions organized by primary topic folder.
 
 Solutions from the CSES Problem Set, organized by section.
 
-**Solved: 14**
+**Solved: 15**
 
 | Section | Solved |
 | --- | --- |
+| [graph-algorithms](./cses/graph-algorithms) | 1 |
 | [introductory-problems](./cses/introductory-problems) | 9 |
 | [range-queries](./cses/range-queries) | 1 |
 | [sorting-and-searching](./cses/sorting-and-searching) | 4 |
