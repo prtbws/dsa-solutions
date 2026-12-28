@@ -7,18 +7,18 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 155**
+**Total solved: 156**
 
 ## Codeforces
 
 Solutions by [prtbws](https://codeforces.com/profile/prtbws), organized by difficulty rating.
 
-**Solved: 24**
+**Solved: 25**
 
 | Difficulty | Solved |
 | --- | --- |
 | [800](./codeforces/800) | 3 |
-| [1600](./codeforces/1600) | 1 |
+| [1600](./codeforces/1600) | 2 |
 | [1700](./codeforces/1700) | 1 |
 | [Unrated](./codeforces/Unrated) | 19 |
 
